@@ -156,7 +156,7 @@ console.log(siva.motto());
 
 ### 🏆 GitHub Trophies
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=byteWizard-007&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1)](https://github.com/byteWizard-007)
+[![trophy](https://github-profile-trophy.vercel.app/?username=byteWizard-007&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=7)](https://github.com/byteWizard-007)
 
 </div>
 
