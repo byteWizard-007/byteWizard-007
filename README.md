@@ -152,12 +152,40 @@ console.log(siva.motto());
 <!--  9. TROPHY WALL                                                  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
+
 <div align="center">
+🏆 GitHub Trophies
 
-### 🏆 GitHub Trophies
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=byteWizard-007&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=7)](https://github.com/byteWizard-007)
-
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/🏆%20Multi--Commit-Committer-70A5FD?style=for-the-badge&labelColor=0D1117" />
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/⭐%20Stars-Earned-FF6C37?style=for-the-badge&labelColor=0D1117" />
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/🍴%20Forks-Creator-70A5FD?style=for-the-badge&labelColor=0D1117" />
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/🔁%20Pull%20Request-Contributor-FF6C37?style=for-the-badge&labelColor=0D1117" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/📦%20Repositories-Builder-70A5FD?style=for-the-badge&labelColor=0D1117" />
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/👥%20Followers-Growing-FF6C37?style=for-the-badge&labelColor=0D1117" />
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/🔗%20Blockchain-Innovator-70A5FD?style=for-the-badge&labelColor=0D1117" />
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/🚀%20Full%20Stack-Developer-FF6C37?style=for-the-badge&labelColor=0D1117" />
+    </td>
+  </tr>
+</table>
 </div>
 
 ---
